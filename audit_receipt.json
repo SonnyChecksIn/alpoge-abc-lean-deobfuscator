@@ -1,0 +1,329 @@
+{
+  "status": "PASS",
+  "checks": {
+    "tarball_sha256": {
+      "part10.tar.gz": {
+        "expected": "2806b4b5ab3f7917e134ec6f0e3a9e38f3cd87bc96474a455afed7efe46a40bc",
+        "got": "2806b4b5ab3f7917e134ec6f0e3a9e38f3cd87bc96474a455afed7efe46a40bc",
+        "pass": true
+      },
+      "part11.tar.gz": {
+        "expected": "d2cef27a4339fd50c92153af5da89cd0a80a2a4b7ee61324eca3b7dd3fbc1d62",
+        "got": "d2cef27a4339fd50c92153af5da89cd0a80a2a4b7ee61324eca3b7dd3fbc1d62",
+        "pass": true
+      }
+    },
+    "cone": {
+      "modules": 2511,
+      "p_modules": 2447,
+      "q_modules": 62,
+      "statement_modules": 2,
+      "lines": 324565,
+      "static_scan": {
+        "sorry": 0,
+        "admit": 0,
+        "axiom": 0,
+        "native_decide": 0
+      },
+      "pass": true
+    },
+    "term_call_chain": {
+      "passed": 18,
+      "total": 18,
+      "links": [
+        {
+          "module": "Statements.AbcInequalityRationalsProved",
+          "decl": "w765667",
+          "callees": [
+            "w398142"
+          ],
+          "in_cone": true,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "module": "P.M51623",
+          "decl": "w398142",
+          "callees": [
+            "v942309"
+          ],
+          "in_cone": true,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "module": "P.M51623",
+          "decl": "v942309",
+          "callees": [
+            "w053171",
+            "w457980",
+            "w323943",
+            "w014220"
+          ],
+          "in_cone": true,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "module": "P.M95433",
+          "decl": "w053171",
+          "callees": [
+            "w586686",
+            "w070138",
+            "w410714",
+            "w086910"
+          ],
+          "in_cone": true,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "module": "P.M95433",
+          "decl": "w586686",
+          "callees": [
+            "w269760",
+            "w177196",
+            "w213048",
+            "w763049",
+            "w550384"
+          ],
+          "in_cone": true,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "module": "P.M35315",
+          "decl": "w177196",
+          "callees": [
+            "w292493"
+          ],
+          "in_cone": true,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "module": "P.M35315",
+          "decl": "w292493",
+          "callees": [
+            "w148654",
+            "w811547",
+            "w378748",
+            "w196616"
+          ],
+          "in_cone": true,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "module": "P.M14770",
+          "decl": "w148654",
+          "callees": [
+            "w423685",
+            "w549186",
+            "v452872"
+          ],
+          "in_cone": true,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "module": "P.M91195",
+          "decl": "w423685",
+          "callees": [
+            "v211985",
+            "w091369",
+            "w761452"
+          ],
+          "in_cone": true,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "module": "P.M19771",
+          "decl": "w549186",
+          "callees": [
+            "w481863",
+            "w284285"
+          ],
+          "in_cone": true,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "module": "P.M59042",
+          "decl": "w549186",
+          "callees": [
+            "w389242",
+            "w131036"
+          ],
+          "in_cone": true,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "module": "P.M27339",
+          "decl": "v452872",
+          "callees": [
+            "w786512",
+            "w666273"
+          ],
+          "in_cone": true,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "module": "P.M27339",
+          "decl": "w666273",
+          "callees": [
+            "w994856"
+          ],
+          "in_cone": true,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "module": "P.M27266",
+          "decl": "w811547",
+          "callees": [
+            "w606551"
+          ],
+          "in_cone": true,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "module": "P.M55384",
+          "decl": "w378748",
+          "callees": [
+            "w079990"
+          ],
+          "in_cone": true,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "module": "P.M02305",
+          "decl": "w457980",
+          "callees": [
+            "w810608"
+          ],
+          "in_cone": true,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "module": "P.M38351",
+          "decl": "w014220",
+          "callees": [
+            "w838412",
+            "v285448"
+          ],
+          "in_cone": true,
+          "missing": [],
+          "pass": true
+        },
+        {
+          "module": "P.M12451",
+          "decl": "w070138",
+          "callees": [
+            "w719260",
+            "w590723"
+          ],
+          "in_cone": true,
+          "missing": [],
+          "pass": true
+        }
+      ]
+    },
+    "math_anchors": {
+      "passed": 12,
+      "total": 12,
+      "items": [
+        {
+          "anchor": "four_point_crossing_diagonals",
+          "module": "P.M64375",
+          "in_cone": true,
+          "found": true,
+          "pass": true
+        },
+        {
+          "anchor": "four_cycle_cross_equality",
+          "module": "P.M32970",
+          "in_cone": true,
+          "found": true,
+          "pass": true
+        },
+        {
+          "anchor": "flat_on_euclidean_R2",
+          "module": "P.M82827",
+          "in_cone": true,
+          "found": true,
+          "pass": true
+        },
+        {
+          "anchor": "zorn_minimal_liouville",
+          "module": "P.M82827",
+          "in_cone": true,
+          "found": true,
+          "pass": true
+        },
+        {
+          "anchor": "adelic_padic_val",
+          "module": "P.M32461",
+          "in_cone": true,
+          "found": true,
+          "pass": true
+        },
+        {
+          "anchor": "entropy_degree_floor",
+          "module": "P.M54950",
+          "in_cone": true,
+          "found": true,
+          "pass": true
+        },
+        {
+          "anchor": "lifts_prime_window_J10",
+          "module": "P.M40786",
+          "in_cone": true,
+          "found": true,
+          "pass": true
+        },
+        {
+          "anchor": "char_p_fpbar",
+          "module": "P.M13756",
+          "in_cone": true,
+          "found": true,
+          "pass": true
+        },
+        {
+          "anchor": "witt_verschiebung_teichmuller",
+          "module": "Q.M54411",
+          "in_cone": true,
+          "found": true,
+          "pass": true
+        },
+        {
+          "anchor": "tower2_log_threshold",
+          "module": "P.M12451",
+          "in_cone": true,
+          "found": true,
+          "pass": true
+        },
+        {
+          "anchor": "tower3_abc_exponentiation",
+          "module": "P.M86911",
+          "in_cone": true,
+          "found": true,
+          "pass": true
+        },
+        {
+          "anchor": "stage1_6561_gadget",
+          "module": "P.M22157",
+          "in_cone": true,
+          "found": true,
+          "pass": true
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,370 @@
+{
+  "total_files": 52,
+  "total_replacements": 1247,
+  "modules": [
+    {
+      "file": "01_Statements_AbcInequalityRationals.lean",
+      "original_module": "Statements.AbcInequalityRationals",
+      "role": "Stage 7: Public abc statement",
+      "lines": 49,
+      "replacements": 0
+    },
+    {
+      "file": "02_Statements_AbcInequalityRationalsProved.lean",
+      "original_module": "Statements.AbcInequalityRationalsProved",
+      "role": "Stage 7: Top-level proof wrapper",
+      "lines": 17,
+      "replacements": 10
+    },
+    {
+      "file": "03_M51623_TopAssembly.lean",
+      "original_module": "P.M51623",
+      "role": "Stage 7: Final 5-line assembly proving abc + log-abc + companion",
+      "lines": 42,
+      "replacements": 37
+    },
+    {
+      "file": "04_M95433_MasterAbcTheorem.lean",
+      "original_module": "P.M95433",
+      "role": "Stage 7: Master theorem combining lifts + 24-piece local engine",
+      "lines": 34,
+      "replacements": 31
+    },
+    {
+      "file": "05_M23522_AbcStatements.lean",
+      "original_module": "P.M23522",
+      "role": "Stage 7: Internal definitions of abc, log-abc, and companion bound",
+      "lines": 15,
+      "replacements": 9
+    },
+    {
+      "file": "06_M12451_Tower3Derivation.lean",
+      "original_module": "P.M12451",
+      "role": "Stage 7: Log-threshold <= tower 2 (12j+65) -> tower 3 (12n+90)",
+      "lines": 41,
+      "replacements": 41
+    },
+    {
+      "file": "07_M09223_AbcReductionDefs.lean",
+      "original_module": "P.M09223",
+      "role": "Stage 7: Reduction interfaces and parameter bounds",
+      "lines": 60,
+      "replacements": 26
+    },
+    {
+      "file": "08_M74499_Tower2Bound.lean",
+      "original_module": "P.M74499",
+      "role": "Stage 7: Double-exponential depth/size bound",
+      "lines": 119,
+      "replacements": 20
+    },
+    {
+      "file": "09_M06157_TowerExponentHelper.lean",
+      "original_module": "P.M06157",
+      "role": "Stage 7: Tower exponent arithmetic helper",
+      "lines": 110,
+      "replacements": 19
+    },
+    {
+      "file": "10_M38351_AbcToMasterVanishing.lean",
+      "original_module": "P.M38351",
+      "role": "Stage 6: Feeds Fin 3 (a,b,c) system into MasterWittJetVanishing",
+      "lines": 28,
+      "replacements": 4
+    },
+    {
+      "file": "11_M41697_P1AuxPolyAndThreshold.lean",
+      "original_module": "P.M41697",
+      "role": "Stage 6: P^1 homogeneous auxiliary polynomial & AbcLogThreshold",
+      "lines": 117,
+      "replacements": 66
+    },
+    {
+      "file": "12_M56484_MasterWittJetVanishing.lean",
+      "original_module": "P.M56484",
+      "role": "Stage 6: Core MasterWittJetVanishing (v285448) & FormulaAtom defs",
+      "lines": 121,
+      "replacements": 85
+    },
+    {
+      "file": "13_M44363_LocalPrimeShiftVanishing.lean",
+      "original_module": "P.M44363",
+      "role": "Stage 6: Prime-shift reduction w157367 -> v285448",
+      "lines": 38,
+      "replacements": 23
+    },
+    {
+      "file": "14_M36453_WittJetPolyRing.lean",
+      "original_module": "P.M36453",
+      "role": "Stage 6: Weighted Witt/Greenberg jet polynomial ring & dual",
+      "lines": 106,
+      "replacements": 51
+    },
+    {
+      "file": "15_M01690_WittJetOrderSubmodules.lean",
+      "original_module": "P.M01690",
+      "role": "Stage 6: Witt-jet vanishing order submodules on 3 points",
+      "lines": 277,
+      "replacements": 27
+    },
+    {
+      "file": "16_M28137_WittWeightLemmas.lean",
+      "original_module": "P.M28137",
+      "role": "Stage 6: Weight linearity lemmas for Witt-jet monomials",
+      "lines": 436,
+      "replacements": 90
+    },
+    {
+      "file": "17_Q_M54411_WittVerschiebungTeichmuller.lean",
+      "original_module": "Q.M54411",
+      "role": "Stage 6: WittVector Verschiebung + Teichmuller expansion",
+      "lines": 172,
+      "replacements": 0
+    },
+    {
+      "file": "18_M27402_HenselianWittLift.lean",
+      "original_module": "P.M27402",
+      "role": "Stage 6: Hensel lifting of Teichmuller lifts in Witt vectors",
+      "lines": 61,
+      "replacements": 0
+    },
+    {
+      "file": "19_M02305_Instantiated24PieceEngine.lean",
+      "original_module": "P.M02305",
+      "role": "Stage 5: Instantiates 24-piece mod-p^n local engine",
+      "lines": 33,
+      "replacements": 7
+    },
+    {
+      "file": "20_M57609_Assemble24PieceEngine.lean",
+      "original_module": "P.M57609",
+      "role": "Stage 5: Combines trace, cells, shift, box, word, block, kernel, upper, lower, glue",
+      "lines": 130,
+      "replacements": 57
+    },
+    {
+      "file": "21_M67108_LocalEngineAndRuleInequality.lean",
+      "original_module": "P.M67108",
+      "role": "Stage 5: LocalModPnLengthEngine & RuleLengthInequality",
+      "lines": 99,
+      "replacements": 93
+    },
+    {
+      "file": "22_M56765_LocalToGlobalRuleBridge.lean",
+      "original_module": "P.M56765",
+      "role": "Stage 5: Bridges 24-piece local engine to RuleLengthInequality",
+      "lines": 149,
+      "replacements": 29
+    },
+    {
+      "file": "23_M38138_ModPnFormulaEvaluation.lean",
+      "original_module": "P.M38138",
+      "role": "Stage 5: Evaluates LatticeFormula in mod-p^n continuous-rank space",
+      "lines": 92,
+      "replacements": 25
+    },
+    {
+      "file": "24_M35315_InstantiateAdelicAndLifts.lean",
+      "original_module": "P.M35315",
+      "role": "Stage 4: Instantiates concrete adelic space A, degree d, and lifts",
+      "lines": 43,
+      "replacements": 12
+    },
+    {
+      "file": "25_M54950_GlobalToLocalLiftsProp.lean",
+      "original_module": "P.M54950",
+      "role": "Stage 4: Defines GlobalToLocalLiftsProp (w734085)",
+      "lines": 169,
+      "replacements": 58
+    },
+    {
+      "file": "26_M40786_AlmostAllPrimesLift.lean",
+      "original_module": "P.M40786",
+      "role": "Stage 4: AlmostAllPrimesFiltrationLift (w370106) for p in [J^10, 2J^10]",
+      "lines": 66,
+      "replacements": 15
+    },
+    {
+      "file": "27_M98521_GlobalToLocalLiftsProof.lean",
+      "original_module": "P.M98521",
+      "role": "Stage 4: Top-level proof of global_to_local_lifts_thm",
+      "lines": 86,
+      "replacements": 5
+    },
+    {
+      "file": "28_M13756_CharPModelHaarP1Pencil.lean",
+      "original_module": "P.M13756",
+      "role": "Stage 4: FpBar, Haar measure dmu/mu on [1,p), P^1(F_p) pencil",
+      "lines": 334,
+      "replacements": 34
+    },
+    {
+      "file": "29_M11504_CharPModelControl.lean",
+      "original_module": "P.M11504",
+      "role": "Stage 4: Control estimates for char-p filtration families",
+      "lines": 158,
+      "replacements": 11
+    },
+    {
+      "file": "30_M55384_ExistsArakelovDegree.lean",
+      "original_module": "P.M55384",
+      "role": "Stage 3: Constructs ArakelovEntropyDegree from invariant functional",
+      "lines": 49,
+      "replacements": 7
+    },
+    {
+      "file": "31_M65603_AmenableFunctional.lean",
+      "original_module": "P.M65603",
+      "role": "Stage 3: Amenable-group invariant separating linear functional",
+      "lines": 141,
+      "replacements": 20
+    },
+    {
+      "file": "32_M69642_GoodReductionAndUltralimit.lean",
+      "original_module": "P.M69642",
+      "role": "Stage 3: GoodReductionAndRegularity & UltralimitContinuousRank",
+      "lines": 194,
+      "replacements": 30
+    },
+    {
+      "file": "33_M61322_GoodReduction2000.lean",
+      "original_module": "P.M61322",
+      "role": "Stage 3: Verifies GoodReductionAndRegularity at C = 2000",
+      "lines": 27,
+      "replacements": 6
+    },
+    {
+      "file": "34_M89781_IsRatHeightInterface.lean",
+      "original_module": "P.M89781",
+      "role": "Stage 3: IsRat height-bounded filtrations & mod-p compatibility",
+      "lines": 135,
+      "replacements": 32
+    },
+    {
+      "file": "35_M32461_AdelicContinuousRankQ.lean",
+      "original_module": "P.M32461",
+      "role": "Stage 2: AdelicContinuousRankSpaceQ (v746865) with mod-l & product formula",
+      "lines": 107,
+      "replacements": 22
+    },
+    {
+      "file": "36_M03434_ContinuousRankLattice.lean",
+      "original_module": "P.M03434",
+      "role": "Stage 2: ContinuousRankLattice (w322504) axioms over ring R",
+      "lines": 59,
+      "replacements": 5
+    },
+    {
+      "file": "37_M35644_EquivariantRankSpace.lean",
+      "original_module": "P.M35644",
+      "role": "Stage 2: EquivariantContinuousRankSpace (w058570)",
+      "lines": 197,
+      "replacements": 43
+    },
+    {
+      "file": "38_M85227_LocallyFinitePermGroup.lean",
+      "original_module": "P.M85227",
+      "role": "Stage 2: LocallyFinitePermGroup (w354531) on infinite product space",
+      "lines": 163,
+      "replacements": 14
+    },
+    {
+      "file": "39_M27266_AdelicFromPreAdelic.lean",
+      "original_module": "P.M27266",
+      "role": "Stage 2: Upgrades PreAdelicContinuousRankQ -> AdelicContinuousRankSpaceQ",
+      "lines": 70,
+      "replacements": 8
+    },
+    {
+      "file": "40_M17294_PreAdelicDef.lean",
+      "original_module": "P.M17294",
+      "role": "Stage 2: Defines PreAdelicContinuousRankQ (v827334)",
+      "lines": 67,
+      "replacements": 18
+    },
+    {
+      "file": "41_M14770_BridgeFromTensorLB.lean",
+      "original_module": "P.M14770",
+      "role": "Stage 2: Entry bridge calling TensorLowerBound -> PreAdelicQ",
+      "lines": 12,
+      "replacements": 9
+    },
+    {
+      "file": "42_M27339_LatticeAndProductFromFlat.lean",
+      "original_module": "P.M27339",
+      "role": "Stage 2: Builds PreAdelicQ + mod-l product formula from MinimalFlatLiouvilleBundle",
+      "lines": 34,
+      "replacements": 12
+    },
+    {
+      "file": "43_M96901_ModLReductionFromLiouville.lean",
+      "original_module": "P.M96901",
+      "role": "Stage 2: Proves global log(l) product sum from Flat.liouville",
+      "lines": 196,
+      "replacements": 21
+    },
+    {
+      "file": "44_M82827_FlatAndMinimalLiouville.lean",
+      "original_module": "P.M82827",
+      "role": "Stage 2: EuclideanPlaneR2, Flat, AdelicCRTApprox, MinimalFlatLiouvilleBundle",
+      "lines": 53,
+      "replacements": 16
+    },
+    {
+      "file": "45_M64375_MetricTensorFunctional.lean",
+      "original_module": "P.M64375",
+      "role": "Stage 2: MetricTensorFunctional (v412880) axioms (mono, mul, push, add, dist)",
+      "lines": 153,
+      "replacements": 9
+    },
+    {
+      "file": "46_M59042_ZornMinimalFlat.lean",
+      "original_module": "P.M59042",
+      "role": "Stage 2: Zorn minimality in closed set K -> liouville CRT inequality",
+      "lines": 91,
+      "replacements": 13
+    },
+    {
+      "file": "47_M19771_TensorLBToMinimalFlat.lean",
+      "original_module": "P.M19771",
+      "role": "Stage 2: Connects FourCycleTensorLowerBound -> MinimalFlatLiouvilleBundle",
+      "lines": 16,
+      "replacements": 7
+    },
+    {
+      "file": "48_M84683_StrassenDualityTensorLB.lean",
+      "original_module": "P.M84683",
+      "role": "Stage 1->2: Strassen/Hahn-Banach duality from FourCycleTensorLowerBound",
+      "lines": 134,
+      "replacements": 13
+    },
+    {
+      "file": "49_M91195_TensorLowerBoundProof.lean",
+      "original_module": "P.M91195",
+      "role": "Stage 1: Proof by contradiction of FourCycleTensorLowerBound",
+      "lines": 13,
+      "replacements": 7
+    },
+    {
+      "file": "50_M32970_FourCycleTensorDef.lean",
+      "original_module": "P.M32970",
+      "role": "Stage 1: Foundation stone FourCycleTensorLowerBound (w026558) on (Fin 2^N)^4",
+      "lines": 83,
+      "replacements": 28
+    },
+    {
+      "file": "51_M95262_FourCycleAndExpanderDefs.lean",
+      "original_module": "P.M95262",
+      "role": "Stage 1: LowRankFourCycleApproxProp & ExpanderPermutationRoutingProp",
+      "lines": 41,
+      "replacements": 15
+    },
+    {
+      "file": "52_M22157_CoreContradiction.lean",
+      "original_module": "P.M22157",
+      "role": "Stage 1: Contradiction four_cycle_vs_expander_contradiction (6561-state gadget)",
+      "lines": 51,
+      "replacements": 7
+    }
+  ]
+}
